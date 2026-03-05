@@ -1,0 +1,2 @@
+2026-01-27 19:57:26,026 - MainThread - ERROR - No such comm target registered: jupyter.widget.control
+2026-01-27 19:57:26,029 - MainThread - WARNING - No such comm: 466a575b-1cac-459e-b74a-cca0f731842b

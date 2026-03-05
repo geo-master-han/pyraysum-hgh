@@ -1,0 +1,251 @@
+[I 2025-11-17 08:09:22.862 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2025-11-17 08:09:22.866 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2025-11-17 08:09:22.870 ServerApp] jupyterlab | extension was successfully linked.
+[I 2025-11-17 08:09:22.874 ServerApp] notebook | extension was successfully linked.
+[I 2025-11-17 08:09:23.276 ServerApp] notebook_shim | extension was successfully linked.
+[I 2025-11-17 08:09:23.347 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2025-11-17 08:09:23.349 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2025-11-17 08:09:23.350 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2025-11-17 08:09:23.355 LabApp] JupyterLab extension loaded from /home/hgh/anaconda3/envs/prs/lib/python3.8/site-packages/jupyterlab
+[I 2025-11-17 08:09:23.355 LabApp] JupyterLab application directory is /home/hgh/anaconda3/envs/prs/share/jupyter/lab
+[I 2025-11-17 08:09:23.356 LabApp] Extension Manager is 'pypi'.
+[I 2025-11-17 08:09:23.368 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2025-11-17 08:09:23.371 ServerApp] notebook | extension was successfully loaded.
+[I 2025-11-17 08:09:23.372 ServerApp] The port 8888 is already in use, trying another port.
+[I 2025-11-17 08:09:23.372 ServerApp] Serving notebooks from local directory: /home/hgh/software/pyraysum/pyraysum/examples/notebooks
+[I 2025-11-17 08:09:23.372 ServerApp] Jupyter Server 2.14.2 is running at:
+[I 2025-11-17 08:09:23.372 ServerApp] http://localhost:8889/tree?token=9b20eed8105461b6b90d35926d003a48d9e10709ad2e93f9
+[I 2025-11-17 08:09:23.372 ServerApp]     http://127.0.0.1:8889/tree?token=9b20eed8105461b6b90d35926d003a48d9e10709ad2e93f9
+[I 2025-11-17 08:09:23.372 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[W 2025-11-17 08:09:24.480 ServerApp] No web browser found: Error('could not locate runnable browser').
+[C 2025-11-17 08:09:24.480 ServerApp] 
+    
+    To access the server, open this file in a browser:
+        file:///home/hgh/.local/share/jupyter/runtime/jpserver-951564-open.html
+    Or copy and paste one of these URLs:
+        http://localhost:8889/tree?token=9b20eed8105461b6b90d35926d003a48d9e10709ad2e93f9
+        http://127.0.0.1:8889/tree?token=9b20eed8105461b6b90d35926d003a48d9e10709ad2e93f9
+[I 2025-11-17 08:09:25.121 ServerApp] Skipped non-installed server(s): bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+[I 2025-11-17 08:10:20.988 ServerApp] 302 GET / (@127.0.0.1) 0.61ms
+[I 2025-11-17 08:12:20.916 ServerApp] Kernel started: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 08:12:21.455 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 08:12:21.473 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 08:12:21.493 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 08:12:29.137 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 08:14:19.662 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:16:20.424 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:18:20.693 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:18:25.021 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 08:18:25.495 ServerApp] Kernel started: 311ec602-f08e-4eaa-94b2-816bcf065372
+[I 2025-11-17 08:18:26.336 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 08:20:24.858 ServerApp] Saving file at /Single_Obtain_RF_Event.ipynb
+[I 2025-11-17 08:22:25.520 ServerApp] Saving file at /Single_Obtain_RF_Event.ipynb
+[I 2025-11-17 08:31:26.375 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 08:31:26.392 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 08:31:26.604 ServerApp] Kernel started: a5df02dd-b8bb-4e63-ad0e-8b98c864426d
+[I 2025-11-17 08:31:27.039 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 08:40:20.651 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:41:48.268 ServerApp] Kernel interrupted: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 08:41:48.446 ServerApp] Kernel interrupted: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 08:41:48.861 ServerApp] Kernel interrupted: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 08:41:49.040 ServerApp] Kernel interrupted: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 08:42:20.100 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:44:20.702 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:46:21.405 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:48:20.660 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:50:21.673 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[W 2025-11-17 08:50:21.709 ServerApp] /home/hgh/software/pyraysum/pyraysum/examples/notebooks/.~Single_Obtain_AT_Event.ipynb doesn't exist
+[I 2025-11-17 08:52:20.932 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:54:21.590 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:56:21.027 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:58:25.155 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 08:59:19.184 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 08:59:19.198 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 08:59:19.214 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 09:00:42.991 ServerApp] Kernel interrupted: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 09:00:43.242 ServerApp] Kernel interrupted: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 09:00:47.861 ServerApp] Kernel interrupted: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 09:00:49.203 ServerApp] Kernel interrupted: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
+[I 2025-11-17 09:01:30.665 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:2834befb-f1ee-4ae9-9d47-c3c366daa8ca
+[I 2025-11-17 09:01:33.192 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:698d6141-4f37-402e-ae95-bf2d3363b683
+[I 2025-11-17 09:01:34.666 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:cd46e41d-2b3d-439c-b279-174f282195f1
+[I 2025-11-17 09:01:36.945 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 09:01:36.960 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 09:01:36.981 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 09:01:38.815 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:c88ec451-182e-4315-92b4-2a7219948247
+[I 2025-11-17 09:01:38.816 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:548dbc03-ce19-42e3-9466-91fe542946cf
+[I 2025-11-17 09:01:38.816 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:1d54645f-8921-4739-b383-185db5d74194
+[I 2025-11-17 09:01:39.116 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 09:03:17.028 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 09:05:16.082 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 09:07:18.285 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 09:09:22.539 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[W 2025-11-17 09:09:22.582 ServerApp] /home/hgh/software/pyraysum/pyraysum/examples/notebooks/.~Single_Obtain_AT_Event.ipynb doesn't exist
+[I 2025-11-17 09:11:29.661 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 09:13:30.784 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 09:16:06.707 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 09:32:09.899 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 09:32:09.917 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 09:32:09.936 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 09:32:09.992 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:71fd4cb1-69b7-4eb0-a06e-a914e1c4d837
+[I 2025-11-17 09:32:09.992 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:f80fc9ac-55d6-4b3f-9e87-f7c5dac8ef7e
+[I 2025-11-17 09:33:12.870 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-17 09:34:03.516 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 09:34:03.536 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 09:34:03.560 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 09:34:03.716 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:ad81e4e7-4858-4773-93fd-e6158dd9bd40
+[I 2025-11-17 09:34:03.717 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:b9d54852-43e0-4daf-9547-5fa17132f5e9
+[I 2025-11-17 09:34:03.800 ServerApp] Kernel started: aadacc6e-907f-4cf3-a3e5-982673bd99e9
+[I 2025-11-17 09:34:04.696 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-17 09:36:42.135 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 09:36:42.156 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 09:36:42.171 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 09:36:42.186 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-17 09:36:42.438 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:584a13f0-018a-4c38-afcf-bc81814e949b
+[I 2025-11-17 09:36:42.438 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:0b2e47a9-f554-4205-b761-723ecf193c33
+[I 2025-11-17 09:36:42.787 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 09:38:03.514 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 09:40:04.266 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 09:40:04.634 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 09:40:04.669 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 09:40:04.704 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 09:40:04.742 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-17 09:40:04.803 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:6efdcea3-677c-4c6e-8d6a-055496a5a44b
+[I 2025-11-17 09:40:04.880 ServerApp] Kernel started: f583c183-3e30-4738-95d3-aa591e8045bb
+[I 2025-11-17 09:40:05.320 ServerApp] Connecting to kernel f583c183-3e30-4738-95d3-aa591e8045bb.
+[I 2025-11-17 09:40:09.915 ServerApp] Starting buffering for f583c183-3e30-4738-95d3-aa591e8045bb:f4d14c5f-e6d0-4924-ac3a-25406ef8ccb3
+[I 2025-11-17 09:42:03.711 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 09:44:04.467 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 09:46:03.828 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 09:48:04.186 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 09:53:42.276 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 09:54:05.388 ServerApp] Kernel interrupted: aadacc6e-907f-4cf3-a3e5-982673bd99e9
+[I 2025-11-17 09:54:05.541 ServerApp] Kernel interrupted: aadacc6e-907f-4cf3-a3e5-982673bd99e9
+[I 2025-11-17 09:55:43.427 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 09:57:17.718 ServerApp] Starting buffering for aadacc6e-907f-4cf3-a3e5-982673bd99e9:a9e3c789-9a49-4f75-b3af-eae7fb578b2c
+[I 2025-11-17 09:57:26.831 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:64e14227-4d3e-4c5c-bc60-b0976cb50ef5
+[I 2025-11-17 09:57:27.727 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:ac65af74-86df-43f5-b32e-7f3f79a133c6
+[I 2025-11-17 10:37:18.588 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 10:37:18.609 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 10:37:18.624 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 10:37:18.643 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-17 10:37:18.660 ServerApp] Connecting to kernel f583c183-3e30-4738-95d3-aa591e8045bb.
+[I 2025-11-17 10:37:18.854 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:921081c4-5ce2-4bcd-8247-bf9c17bedcfc
+[I 2025-11-17 10:37:18.855 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:dc1ec293-0471-4f43-9893-66ee55b3b3bf
+[I 2025-11-17 10:37:18.856 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:93eadffe-7b6b-4743-9d56-974569248f5a
+[I 2025-11-17 10:37:18.856 ServerApp] Starting buffering for aadacc6e-907f-4cf3-a3e5-982673bd99e9:cc718eb0-8ba0-46ca-8466-00e40654b19f
+[I 2025-11-17 10:37:18.857 ServerApp] Starting buffering for f583c183-3e30-4738-95d3-aa591e8045bb:86daa4fa-589b-4305-b2b8-0b999f4b4609
+[I 2025-11-17 10:37:19.153 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-17 10:39:17.801 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 10:50:08.446 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 10:50:08.465 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 10:50:08.485 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 10:50:08.504 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-17 10:50:08.521 ServerApp] Connecting to kernel f583c183-3e30-4738-95d3-aa591e8045bb.
+[I 2025-11-17 10:50:10.667 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:0f53e829-5577-40c6-ad77-bc8993a10dbd
+[I 2025-11-17 10:50:10.668 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:4ad56fbc-70ba-4bab-8a25-bfcc9a62752d
+[I 2025-11-17 10:50:10.674 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:bda4fb9a-7e60-45e5-b3ec-c8afd8867801
+[I 2025-11-17 10:50:10.675 ServerApp] Starting buffering for f583c183-3e30-4738-95d3-aa591e8045bb:a565eb86-b791-4c53-83e8-4f70cb8e630f
+[I 2025-11-17 10:50:11.061 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 10:50:11.616 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:371f9c46-2f6b-499d-8bb8-c875fcb9782f
+[I 2025-11-17 10:50:13.851 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 10:50:13.875 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-17 10:50:13.894 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-17 10:50:13.922 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-17 10:50:13.945 ServerApp] Connecting to kernel f583c183-3e30-4738-95d3-aa591e8045bb.
+[I 2025-11-17 10:50:18.392 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:5c8510db-4907-4196-9ca8-d4476c56c15d
+[I 2025-11-17 10:50:18.480 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:2489ab0a-b097-440e-9c8d-ced00560d7e2
+[I 2025-11-17 10:50:18.486 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:fb3965c3-62f2-4f90-ba2d-779e12600d1e
+[I 2025-11-17 10:50:18.492 ServerApp] Starting buffering for f583c183-3e30-4738-95d3-aa591e8045bb:c5f217f5-45f6-4629-9400-5ceda5152adc
+[I 2025-11-17 10:50:22.860 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-17 10:51:19.121 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 10:53:18.378 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-17 16:51:01.037 ServerApp] Saving file at /Multiple_Obtain_RF_Event.ipynb
+[I 2025-11-18 20:03:03.381 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 20:05:02.794 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 20:13:03.810 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 20:15:05.900 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 20:17:05.930 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 20:19:05.916 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 21:17:08.078 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 21:19:08.220 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 21:21:08.332 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 21:55:08.612 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 21:59:08.693 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:01:08.789 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:15:08.910 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:17:08.972 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:21:09.089 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:23:09.333 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:25:09.718 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:27:10.130 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:29:11.134 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:31:12.143 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:33:13.135 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:35:14.205 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:37:15.136 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:39:16.101 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:43:18.148 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:45:19.786 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:47:20.145 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:49:22.297 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:51:23.203 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:53:24.152 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:55:25.159 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:57:30.488 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 22:59:35.169 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:01:36.174 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:03:37.174 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:05:47.507 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:07:48.182 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:09:52.447 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:12:52.497 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:20:18.711 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:22:53.352 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-18 23:26:14.202 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[W 2025-11-18 23:30:52.861 ServerApp] WebSocket ping timeout after 119997 ms.
+[W 2025-11-18 23:30:52.955 ServerApp] 
+[W 2025-11-18 23:30:53.881 ServerApp] 
+[W 2025-11-18 23:30:54.861 ServerApp] 
+[W 2025-11-18 23:30:55.713 ServerApp] 
+[W 2025-11-18 23:30:56.779 ServerApp] 
+[W 2025-11-18 23:30:57.650 ServerApp] 
+[I 2025-11-18 23:30:57.863 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:0ccbc644-8e55-4113-a434-cc30bd47146f
+[I 2025-11-19 14:10:03.934 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-19 14:10:04.083 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-19 14:10:04.083 ServerApp] Restoring connection for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:0ccbc644-8e55-4113-a434-cc30bd47146f
+[I 2025-11-19 14:10:04.091 ServerApp] Replaying 2456 buffered messages
+[W 2025-11-19 14:11:35.980 ServerApp] WebSocket ping timeout after 91896 ms.
+[I 2025-11-19 14:11:40.982 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:0ccbc644-8e55-4113-a434-cc30bd47146f
+[I 2025-11-19 14:15:00.652 ServerApp] Saving file at /Single_Obtain_AT_Event.ipynb
+[I 2025-11-19 14:15:00.810 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-19 14:15:00.810 ServerApp] Restoring connection for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:0ccbc644-8e55-4113-a434-cc30bd47146f
+[I 2025-11-22 03:05:07.140 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:0ccbc644-8e55-4113-a434-cc30bd47146f
+[I 2025-11-22 21:40:40.708 ServerApp] 302 GET / (@127.0.0.1) 0.68ms
+[I 2025-11-22 21:40:41.648 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-22 21:40:41.663 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-22 21:40:41.679 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-22 21:40:41.697 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-22 21:40:41.714 ServerApp] Connecting to kernel f583c183-3e30-4738-95d3-aa591e8045bb.
+[I 2025-11-22 21:40:41.748 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:a58e1154-ad0d-4336-9397-b799a7f02e28
+[I 2025-11-22 21:40:41.748 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:2d64366e-bf4c-4e00-bb5d-89e2d78fa8d1
+[I 2025-11-22 21:40:41.749 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:0fa9afa4-3c80-47de-b5d0-2ab8e61eaf65
+[I 2025-11-22 21:40:41.770 ServerApp] Starting buffering for f583c183-3e30-4738-95d3-aa591e8045bb:3a6c4d6b-3de1-4840-8f01-d63dce3fe73e
+[I 2025-11-22 21:40:44.652 ServerApp] Connecting to kernel 5bb303e9-4bca-4814-b0a2-cf5c37803ebe.
+[I 2025-11-22 21:40:44.667 ServerApp] Connecting to kernel 311ec602-f08e-4eaa-94b2-816bcf065372.
+[I 2025-11-22 21:40:44.684 ServerApp] Connecting to kernel a5df02dd-b8bb-4e63-ad0e-8b98c864426d.
+[I 2025-11-22 21:40:44.698 ServerApp] Connecting to kernel aadacc6e-907f-4cf3-a3e5-982673bd99e9.
+[I 2025-11-22 21:40:44.718 ServerApp] Connecting to kernel f583c183-3e30-4738-95d3-aa591e8045bb.
+[I 2025-11-22 21:40:44.722 ServerApp] Starting buffering for 5bb303e9-4bca-4814-b0a2-cf5c37803ebe:43d6ed4f-4d67-4d13-936f-36ee46d93eb0
+[I 2025-11-22 21:40:44.727 ServerApp] Starting buffering for 311ec602-f08e-4eaa-94b2-816bcf065372:43429e8b-f3be-4fd3-a165-895e19d2c140
+[I 2025-11-22 21:40:44.736 ServerApp] Starting buffering for a5df02dd-b8bb-4e63-ad0e-8b98c864426d:70bed3b1-e843-4e6e-a942-c82de7323297
+[I 2025-11-22 21:40:44.768 ServerApp] Starting buffering for f583c183-3e30-4738-95d3-aa591e8045bb:584c6917-621e-4ba2-ab82-06d416f4c930
+[I 2025-11-24 17:25:04.032 ServerApp] Starting buffering for aadacc6e-907f-4cf3-a3e5-982673bd99e9:001b8bda-e3da-4e4b-87ce-d78e3ef1bd59
+[C 2025-11-24 17:34:20.441 ServerApp] received signal 15, stopping
+[I 2025-11-24 17:34:20.442 ServerApp] Shutting down 5 extensions
+[I 2025-11-24 17:34:20.442 ServerApp] Shutting down 5 kernels
+[I 2025-11-24 17:34:20.443 ServerApp] Kernel shutdown: aadacc6e-907f-4cf3-a3e5-982673bd99e9
+[I 2025-11-24 17:34:20.444 ServerApp] Kernel shutdown: a5df02dd-b8bb-4e63-ad0e-8b98c864426d
+[I 2025-11-24 17:34:20.444 ServerApp] Kernel shutdown: 311ec602-f08e-4eaa-94b2-816bcf065372
+[I 2025-11-24 17:34:20.444 ServerApp] Kernel shutdown: f583c183-3e30-4738-95d3-aa591e8045bb
+[I 2025-11-24 17:34:20.445 ServerApp] Kernel shutdown: 5bb303e9-4bca-4814-b0a2-cf5c37803ebe
